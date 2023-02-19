@@ -6,3 +6,5 @@
 ![TriggerDamageEntity](https://user-images.githubusercontent.com/755461/214093842-4c984966-c3e6-4a6e-baf2-2cfe5d8db975.png)
 ![KinematicAnimationSkill](https://user-images.githubusercontent.com/755461/217302525-1f53c2b8-ad5c-47da-ab9a-b1e7b6b75a4b.png)
 ![CleaveSkill](https://user-images.githubusercontent.com/755461/217303831-341c0b3f-fc2d-4507-be77-4db437efd3ea.gif)
+![WildMMO WIP Item VFX](https://user-images.githubusercontent.com/755461/219974740-a1b53efb-4598-4f32-8899-8a8b75c16c01.gif)
+![Item VFX UI Setup](https://user-images.githubusercontent.com/755461/219975084-2e3fe9df-a686-42c5-a39b-8c4083bf1d6d.gif)
