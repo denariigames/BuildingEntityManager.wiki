@@ -10,3 +10,4 @@
 ![Item VFX UI Setup](https://user-images.githubusercontent.com/755461/219975084-2e3fe9df-a686-42c5-a39b-8c4083bf1d6d.gif)
 ![ConditionalSkill](https://user-images.githubusercontent.com/755461/223500386-9979f2c6-db4d-4236-82c9-333669697d5c.png)
 ![Code-compressed](https://user-images.githubusercontent.com/755461/229369440-0b9e7dab-14d2-4569-aade-5487ca045675.gif)
+![CustomAnimationKey](https://github.com/denariigames/BuildingEntityManager/assets/755461/668d14f6-d69d-4e36-b6df-4026281319a1)
