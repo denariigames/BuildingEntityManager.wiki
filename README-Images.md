@@ -11,3 +11,4 @@
 ![ConditionalSkill](https://user-images.githubusercontent.com/755461/223500386-9979f2c6-db4d-4236-82c9-333669697d5c.png)
 ![Code-compressed](https://user-images.githubusercontent.com/755461/229369440-0b9e7dab-14d2-4569-aade-5487ca045675.gif)
 ![CustomAnimationKey](https://github.com/denariigames/BuildingEntityManager/assets/755461/668d14f6-d69d-4e36-b6df-4026281319a1)
+![EventLogs](https://github.com/denariigames/BuildingEntityManager/assets/755461/af9470fc-466f-4e0e-8c85-4232567d9e24)
