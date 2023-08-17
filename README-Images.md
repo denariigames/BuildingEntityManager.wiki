@@ -12,3 +12,4 @@
 ![Code-compressed](https://user-images.githubusercontent.com/755461/229369440-0b9e7dab-14d2-4569-aade-5487ca045675.gif)
 ![CustomAnimationKey](https://github.com/denariigames/BuildingEntityManager/assets/755461/668d14f6-d69d-4e36-b6df-4026281319a1)
 ![EventLogs](https://github.com/denariigames/BuildingEntityManager/assets/755461/af9470fc-466f-4e0e-8c85-4232567d9e24)
+![ItemEquipManager](https://github.com/denariigames/BuildingEntityManager/assets/755461/bd5fe370-e7d1-4fb1-b8a1-9d29730e182a)
