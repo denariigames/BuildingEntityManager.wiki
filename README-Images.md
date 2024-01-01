@@ -13,3 +13,5 @@
 ![CustomAnimationKey](https://github.com/denariigames/BuildingEntityManager/assets/755461/668d14f6-d69d-4e36-b6df-4026281319a1)
 ![EventLogs](https://github.com/denariigames/BuildingEntityManager/assets/755461/af9470fc-466f-4e0e-8c85-4232567d9e24)
 ![ItemEquipManager](https://github.com/denariigames/BuildingEntityManager/assets/755461/bd5fe370-e7d1-4fb1-b8a1-9d29730e182a)
+![GMCommand-access](https://github.com/denariigames/BuildingEntityManager/assets/755461/2dbc71dc-9eab-41cf-ac37-9acf43e77cd9)
+![GMCommandExt-config](https://github.com/denariigames/BuildingEntityManager/assets/755461/043fca0c-9ab8-4880-b57e-ba4d02aa82f2)
